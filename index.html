@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Mahi — From Annu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Starry Night Background Canvas -->
+  <canvas id="starCanvas"></canvas>
+  <!-- Confetti Canvas -->
+  <canvas id="confettiCanvas"></canvas>
+  <!-- Floating Sky Lanterns Container -->
+  <div id="lanternContainer" aria-hidden="true"></div>
+
+  <!-- Music Toggle Floating Button -->
+  <button id="musicBtn" class="music-btn" aria-label="Toggle birthday music">
+    <span class="music-icon" id="musicIcon">♪</span>
+    <span class="music-text" id="musicText">Play Melody</span>
+  </button>
+
+  <!-- Hero Section -->
+  <header class="hero section" id="home">
+    <div class="hero-content fade-in">
+      <p class="eyebrow">A Quiet Wish Under The Stars</p>
+      <h1 class="main-title">Happy Birthday, <span>Mahi</span></h1>
+      <p class="subtitle">
+        Even if our conversations have gone quiet, my wishes for your happiness haven't.
+        May this year bring you gentle days, warm smiles, and everything your heart quietly hopes for.
+      </p>
+      <div class="hero-badge">With warmth, always — Annu</div>
+      <a href="#cake-section" class="btn-primary">Begin Your Birthday Wish ↓</a>
+    </div>
+  </header>
+
+  <!-- Interactive Birthday Cake Section -->
+  <section class="section cake-section" id="cake-section">
+    <div class="container">
+      <p class="section-label">Make A Wish</p>
+      <h2 class="section-title">Blow Out The Candles</h2>
+      <p class="section-desc">
+        Click on the candles (or tap the button below) to blow them out and make your birthday wish.
+      </p>
+
+      <div class="cake-stage">
+        <div class="cake" id="cake">
+          <div class="candles" id="candles">
+            <div class="candle" data-lit="true">
+              <div class="flame"></div>
+              <div class="smoke"></div>
+              <div class="wick"></div>
+              <div class="wax"></div>
+            </div>
+            <div class="candle" data-lit="true">
+              <div class="flame"></div>
+              <div class="smoke"></div>
+              <div class="wick"></div>
+              <div class="wax"></div>
+            </div>
+            <div class="candle" data-lit="true">
+              <div class="flame"></div>
+              <div class="smoke"></div>
+              <div class="wick"></div>
+              <div class="wax"></div>
+            </div>
+          </div>
+          <div class="cake-top-icing"></div>
+          <div class="cake-tier tier-top">
+            <span class="cake-name">Mahi</span>
+          </div>
+          <div class="cake-tier tier-bottom"></div>
+          <div class="cake-plate"></div>
+        </div>
+
+        <p class="wish-message" id="wishMessage"></p>
+
+        <div class="cake-actions">
+          <button id="blowBtn" class="btn-primary">Blow Out Candles</button>
+          <button id="relightBtn" class="btn-secondary hidden">Relight Candles</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 3D Flip Cards Section -->
+  <section class="section cards-section" id="memories">
+    <div class="container">
+      <p class="section-label">Little Things That Stay</p>
+      <h2 class="section-title">Why You Are Still Special</h2>
+      <p class="section-desc">Tap any card to flip it open.</p>
+
+      <div class="cards-grid">
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <span class="card-num">01</span>
+              <span class="card-icon">✦</span>
+              <h3>Your Warmth</h3>
+              <p class="tap-hint">Tap to open</p>
+            </div>
+            <div class="flip-card-back">
+              <p>You have a quiet way of making ordinary moments feel memorable just by being yourself.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <span class="card-num">02</span>
+              <span class="card-icon">☽</span>
+              <h3>Your Smile</h3>
+              <p class="tap-hint">Tap to open</p>
+            </div>
+            <div class="flip-card-back">
+              <p>Even from afar, I still hope you have plenty of reasons to smile every single day.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <span class="card-num">03</span>
+              <span class="card-icon">❀</span>
+              <h3>Unspoken Respect</h3>
+              <p class="tap-hint">Tap to open</p>
+            </div>
+            <div class="flip-card-back">
+              <p>Distance or silence never erased the respect and genuine care I hold for you.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <span class="card-num">04</span>
+              <span class="card-icon">✧</span>
+              <h3>Good Memories</h3>
+              <p class="tap-hint">Tap to open</p>
+            </div>
+            <div class="flip-card-back">
+              <p>Every conversation we ever shared still brings a calm, grateful feeling whenever I think back.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <span class="card-num">05</span>
+              <span class="card-icon">♡</span>
+              <h3>Always Rooted For</h3>
+              <p class="tap-hint">Tap to open</p>
+            </div>
+            <div class="flip-card-back">
+              <p>Whether we talk or not, you will always have someone quietly cheering for your success and peace.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" tabindex="0">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <span class="card-num">06</span>
+              <span class="card-icon">★</span>
+              <h3>This New Year</h3>
+              <p class="tap-hint">Tap to open</p>
+            </div>
+            <div class="flip-card-back">
+              <p>May this new chapter give you endless peace, great health, and dreams that actually come true.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wax-Sealed Letter Section -->
+  <section class="section letter-section" id="letter">
+    <div class="container">
+      <p class="section-label">From Annu's Heart</p>
+      <h2 class="section-title">A Letter For You, Mahi</h2>
+      <p class="section-desc">Click the rose-gold wax seal to open the note.</p>
+
+      <div class="envelope-wrapper" id="envelopeWrapper">
+        <div class="envelope" id="envelope">
+          <div class="envelope-flap"></div>
+          <div class="envelope-body"></div>
+          <button class="wax-seal" id="waxSeal" aria-label="Open wax sealed letter">
+            <span>A</span>
+          </button>
+        </div>
+
+        <article class="letter-paper hidden" id="letterPaper">
+          <p class="letter-date">On Your Birthday</p>
+          <p class="letter-greeting">Dear Mahi,</p>
+          <p>
+            Happy Birthday. I know we haven't been talking lately, and I completely respect your space.
+            I didn't make this to force a conversation or put any pressure on you—I just couldn't let your
+            birthday pass without wishing you properly.
+          </p>
+          <p>
+            Some people leave a mark so genuine that silence doesn't fade it. You are still someone I truly
+            value, and I'm genuinely grateful for all the moments and smiles we shared.
+          </p>
+          <p>
+            Wherever life takes you this year, I hope you stay surrounded by kindness, laughter, and people
+            who appreciate how wonderful you are. Take care of yourself, keep shining, and have the happiest
+            birthday.
+          </p>
+          <p class="letter-sign">
+            Always wishing the best for you,<br />
+            <span>Annu</span>
+          </p>
+          <button class="btn-secondary close-letter-btn" id="closeLetterBtn">Fold Letter Back</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sky Lantern Finale Section -->
+  <section class="section finale-section" id="lanterns">
+    <div class="container">
+      <p class="section-label">One Last Wish</p>
+      <h2 class="section-title">Release A Sky Lantern</h2>
+      <p class="section-desc">
+        Send glowing lanterns into the night sky—each one carries a silent prayer for your happiness.
+      </p>
+      <div class="finale-actions">
+        <button id="lanternBtn" class="btn-primary">Release Sky Lanterns ✨</button>
+      </div>
+      <p class="lantern-counter" id="lanternCounter">Lanterns released: 0</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Crafted with care for <strong>Mahi</strong> • Wished by <strong>Annu</strong></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
